@@ -241,18 +241,6 @@
               <quickChoice>false</quickChoice>
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
-              <choiceParameterLinks>
-                <name>Отбор.Родитель</name>
-                <datapath xsi:type="form:DataPath">
-                  <segments>0</segments>
-                </datapath>
-              </choiceParameterLinks>
-              <choiceParameterLinks>
-                <name>Отбор.Владелец</name>
-                <datapath xsi:type="form:DataPath">
-                  <segments>0</segments>
-                </datapath>
-              </choiceParameterLinks>
               <textSize>Normal</textSize>
             </extInfo>
           </items>
