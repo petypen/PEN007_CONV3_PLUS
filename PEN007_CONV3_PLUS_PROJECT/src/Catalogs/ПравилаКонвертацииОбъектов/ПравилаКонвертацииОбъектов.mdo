@@ -12,7 +12,7 @@
   <extension xsi:type="mdclassExtension:CatalogExtension">
     <extendedConfigurationObject>Checked</extendedConfigurationObject>
   </extension>
-  <forms uuid="b2feb14e-2cfd-4e40-93bc-e28c52306eb9" extendedConfigurationObject="f1553772-cfa9-4185-9739-8e9b0fa70cdc">
+  <forms uuid="121e15b1-b0f7-485e-a50c-41456b66c99b" extendedConfigurationObject="f1553772-cfa9-4185-9739-8e9b0fa70cdc">
     <name>ФормаЭлемента</name>
     <objectBelonging>Adopted</objectBelonging>
     <extension xsi:type="mdclassExtension:BasicFormExtension">
