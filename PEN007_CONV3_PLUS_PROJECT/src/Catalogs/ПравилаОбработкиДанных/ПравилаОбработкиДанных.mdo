@@ -13,7 +13,7 @@
     <extendedConfigurationObject>Checked</extendedConfigurationObject>
   </extension>
   <useStandardCommands>true</useStandardCommands>
-  <forms uuid="940fa488-022b-4937-8f25-714eb17ee5a6" extendedConfigurationObject="2cb032e3-8b66-4af9-838d-76578ae36f84">
+  <forms uuid="5c15d575-58ed-4eea-809b-cf31554523c2" extendedConfigurationObject="2cb032e3-8b66-4af9-838d-76578ae36f84">
     <name>ФормаЭлемента</name>
     <objectBelonging>Adopted</objectBelonging>
     <extension xsi:type="mdclassExtension:BasicFormExtension">
